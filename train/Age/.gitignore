@@ -1,0 +1,16 @@
+# Dataset (DO NOT COMMIT)
+dataset/
+utkface_aligned_cropped/
+crop_part1/
+
+# Python virtual env
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store

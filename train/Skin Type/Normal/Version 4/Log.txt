@@ -1,0 +1,104 @@
+Kaydedilen Model
+Kullanılan cihaz: cuda
+SkinTypeCNN(
+  (conv_layers): Sequential(
+    (0): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (1): ReLU()
+    (2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (3): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (4): ReLU()
+    (5): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (6): Conv2d(64, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (7): ReLU()
+    (8): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  )
+  (fc_layers): Sequential(
+    (0): Flatten(start_dim=1, end_dim=-1)
+    (1): Linear(in_features=100352, out_features=256, bias=True)
+    (2): ReLU()
+    (3): Dropout(p=0.5, inplace=False)
+    (4): Linear(in_features=256, out_features=4, bias=True)
+  )
+)
+Epoch [1/50] | Train Acc: 0.2827 | Val Acc: 0.2550 | Train Loss: 1.4550 | Val Loss: 1.3677
+✓ Yeni en iyi model kaydedildi!
+Epoch [2/50] | Train Acc: 0.3408 | Val Acc: 0.3350 | Train Loss: 1.3386 | Val Loss: 1.3501
+✓ Yeni en iyi model kaydedildi!
+Epoch [3/50] | Train Acc: 0.3959 | Val Acc: 0.3800 | Train Loss: 1.2987 | Val Loss: 1.3173
+✓ Yeni en iyi model kaydedildi!
+Epoch [4/50] | Train Acc: 0.4015 | Val Acc: 0.3850 | Train Loss: 1.2799 | Val Loss: 1.3110
+✓ Yeni en iyi model kaydedildi!
+Epoch [5/50] | Train Acc: 0.4453 | Val Acc: 0.3800 | Train Loss: 1.2423 | Val Loss: 1.3215
+Epoch [6/50] | Train Acc: 0.4484 | Val Acc: 0.3900 | Train Loss: 1.2237 | Val Loss: 1.2923
+✓ Yeni en iyi model kaydedildi!
+Epoch [7/50] | Train Acc: 0.4321 | Val Acc: 0.4500 | Train Loss: 1.2419 | Val Loss: 1.2578
+✓ Yeni en iyi model kaydedildi!
+Epoch [8/50] | Train Acc: 0.4565 | Val Acc: 0.4350 | Train Loss: 1.2110 | Val Loss: 1.2283
+Epoch [9/50] | Train Acc: 0.4715 | Val Acc: 0.3900 | Train Loss: 1.2121 | Val Loss: 1.2607
+Epoch [10/50] | Train Acc: 0.4797 | Val Acc: 0.4600 | Train Loss: 1.1893 | Val Loss: 1.2156
+✓ Yeni en iyi model kaydedildi!
+Epoch [11/50] | Train Acc: 0.4734 | Val Acc: 0.4500 | Train Loss: 1.1825 | Val Loss: 1.2300
+Epoch [12/50] | Train Acc: 0.4959 | Val Acc: 0.4550 | Train Loss: 1.1671 | Val Loss: 1.2240
+Epoch [13/50] | Train Acc: 0.5041 | Val Acc: 0.4600 | Train Loss: 1.1569 | Val Loss: 1.2221
+Epoch [14/50] | Train Acc: 0.5047 | Val Acc: 0.4550 | Train Loss: 1.1485 | Val Loss: 1.1964
+Epoch [15/50] | Train Acc: 0.4947 | Val Acc: 0.4500 | Train Loss: 1.1280 | Val Loss: 1.2342
+Epoch [16/50] | Train Acc: 0.5116 | Val Acc: 0.4600 | Train Loss: 1.1356 | Val Loss: 1.1681
+Epoch [17/50] | Train Acc: 0.4897 | Val Acc: 0.4600 | Train Loss: 1.1391 | Val Loss: 1.1887
+Epoch [18/50] | Train Acc: 0.4972 | Val Acc: 0.4500 | Train Loss: 1.1268 | Val Loss: 1.1977
+Epoch [19/50] | Train Acc: 0.5178 | Val Acc: 0.4350 | Train Loss: 1.1018 | Val Loss: 1.2463
+Epoch [20/50] | Train Acc: 0.5147 | Val Acc: 0.4700 | Train Loss: 1.0942 | Val Loss: 1.1798
+✓ Yeni en iyi model kaydedildi!
+Epoch [21/50] | Train Acc: 0.5447 | Val Acc: 0.4750 | Train Loss: 1.0876 | Val Loss: 1.1966
+✓ Yeni en iyi model kaydedildi!
+Epoch [22/50] | Train Acc: 0.5485 | Val Acc: 0.4600 | Train Loss: 1.0692 | Val Loss: 1.1976
+Epoch [23/50] | Train Acc: 0.5503 | Val Acc: 0.4650 | Train Loss: 1.0624 | Val Loss: 1.2035
+Epoch [24/50] | Train Acc: 0.5410 | Val Acc: 0.4500 | Train Loss: 1.0609 | Val Loss: 1.2011
+Epoch [25/50] | Train Acc: 0.5560 | Val Acc: 0.4750 | Train Loss: 1.0604 | Val Loss: 1.1977
+Epoch [26/50] | Train Acc: 0.5522 | Val Acc: 0.4600 | Train Loss: 1.0458 | Val Loss: 1.1915
+Epoch [27/50] | Train Acc: 0.5672 | Val Acc: 0.4600 | Train Loss: 1.0183 | Val Loss: 1.2492
+Epoch [28/50] | Train Acc: 0.5666 | Val Acc: 0.4550 | Train Loss: 1.0096 | Val Loss: 1.2263
+Epoch [29/50] | Train Acc: 0.5729 | Val Acc: 0.4650 | Train Loss: 0.9997 | Val Loss: 1.1897
+Epoch [30/50] | Train Acc: 0.5585 | Val Acc: 0.4900 | Train Loss: 1.0096 | Val Loss: 1.2439
+✓ Yeni en iyi model kaydedildi!
+Epoch [31/50] | Train Acc: 0.5747 | Val Acc: 0.4750 | Train Loss: 0.9890 | Val Loss: 1.2462
+Epoch [32/50] | Train Acc: 0.5835 | Val Acc: 0.4550 | Train Loss: 0.9605 | Val Loss: 1.2110
+Epoch [33/50] | Train Acc: 0.5847 | Val Acc: 0.4750 | Train Loss: 0.9722 | Val Loss: 1.2271
+Epoch [34/50] | Train Acc: 0.6054 | Val Acc: 0.4600 | Train Loss: 0.9276 | Val Loss: 1.3452
+Epoch [35/50] | Train Acc: 0.6066 | Val Acc: 0.4350 | Train Loss: 0.9458 | Val Loss: 1.2781
+Epoch [36/50] | Train Acc: 0.6116 | Val Acc: 0.4550 | Train Loss: 0.9076 | Val Loss: 1.4024
+Epoch [37/50] | Train Acc: 0.6010 | Val Acc: 0.4650 | Train Loss: 0.9172 | Val Loss: 1.3418
+Epoch [38/50] | Train Acc: 0.6079 | Val Acc: 0.4350 | Train Loss: 0.9326 | Val Loss: 1.2704
+Epoch [39/50] | Train Acc: 0.6191 | Val Acc: 0.4850 | Train Loss: 0.9042 | Val Loss: 1.3163
+Epoch [40/50] | Train Acc: 0.6166 | Val Acc: 0.5100 | Train Loss: 0.9010 | Val Loss: 1.2945
+✓ Yeni en iyi model kaydedildi!
+Epoch [41/50] | Train Acc: 0.6254 | Val Acc: 0.4600 | Train Loss: 0.8921 | Val Loss: 1.3019
+Epoch [42/50] | Train Acc: 0.6254 | Val Acc: 0.4500 | Train Loss: 0.8586 | Val Loss: 1.3528
+Epoch [43/50] | Train Acc: 0.6335 | Val Acc: 0.4550 | Train Loss: 0.8508 | Val Loss: 1.2918
+Epoch [44/50] | Train Acc: 0.6348 | Val Acc: 0.4450 | Train Loss: 0.8390 | Val Loss: 1.3988
+Epoch [45/50] | Train Acc: 0.6579 | Val Acc: 0.4650 | Train Loss: 0.8279 | Val Loss: 1.3253
+Epoch [46/50] | Train Acc: 0.6560 | Val Acc: 0.4500 | Train Loss: 0.8382 | Val Loss: 1.3074
+Epoch [47/50] | Train Acc: 0.6560 | Val Acc: 0.4750 | Train Loss: 0.8235 | Val Loss: 1.3610
+Epoch [48/50] | Train Acc: 0.6554 | Val Acc: 0.4350 | Train Loss: 0.7953 | Val Loss: 1.3976
+Epoch [49/50] | Train Acc: 0.6710 | Val Acc: 0.4750 | Train Loss: 0.7915 | Val Loss: 1.3190
+Epoch [50/50] | Train Acc: 0.6710 | Val Acc: 0.4550 | Train Loss: 0.8092 | Val Loss: 1.3569
+Early stopping tetiklendi. Eğitim durduruldu.
+
+En iyi model yükleniyor...
+
+Final Test Accuracy: 0.4100
+
+
+Test Accuracy: 41.00%
+Confusion matrix heatmap kaydedildi: confusion_matrix.png
+
+Classification Report:
+               precision    recall  f1-score   support
+
+        Oily       0.46      0.36      0.40        50
+         Dry       0.41      0.38      0.40        50
+ Combination       0.42      0.36      0.39        50
+      Normal       0.38      0.54      0.44        50
+
+    accuracy                           0.41       200
+   macro avg       0.42      0.41      0.41       200
+weighted avg       0.42      0.41      0.41       200
